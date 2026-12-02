@@ -1,0 +1,385 @@
+"bundleID","starters","main_entree","salad_soup","side","dessert","avg_rating"
+1,"Cheese Balls","Lobster Roll","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",5.59
+2,"Cheese Balls","Lobster Roll","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",6.8
+3,"Cheese Balls","Lobster Roll","Macaroni Salad","Mashed Potato","Jello Pudding Pops",9.64
+4,"Cheese Balls","Lobster Roll","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",7.31
+5,"Cheese Balls","Lobster Roll","Macaroni Salad","French Fry Basket","Jello Pudding Pops",7.11
+6,"Cheese Balls","Lobster Roll","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",8.9
+7,"Cheese Balls","Lobster Roll","Potato Salad","Mac and Cheese","Jello Pudding Pops",8.7
+8,"Cheese Balls","Lobster Roll","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",9.09
+9,"Cheese Balls","Lobster Roll","Potato Salad","Mashed Potato","Jello Pudding Pops",8.2
+10,"Cheese Balls","Lobster Roll","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",6.87
+11,"Cheese Balls","Lobster Roll","Potato Salad","French Fry Basket","Jello Pudding Pops",6.89
+12,"Cheese Balls","Lobster Roll","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",6.3
+13,"Cheese Balls","Lobster Roll","Spicy Chili","Mac and Cheese","Jello Pudding Pops",5.34
+14,"Cheese Balls","Lobster Roll","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",6.2
+15,"Cheese Balls","Lobster Roll","Spicy Chili","Mashed Potato","Jello Pudding Pops",5.55
+16,"Cheese Balls","Lobster Roll","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",7.48
+17,"Cheese Balls","Lobster Roll","Spicy Chili","French Fry Basket","Jello Pudding Pops",7.09
+18,"Cheese Balls","Lobster Roll","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",7.66
+19,"Cheese Balls","Lobster Roll","Beef Stew","Mac and Cheese","Jello Pudding Pops",7.03
+20,"Cheese Balls","Lobster Roll","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",5.29
+21,"Cheese Balls","Lobster Roll","Beef Stew","Mashed Potato","Jello Pudding Pops",5.5
+22,"Cheese Balls","Lobster Roll","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",6.77
+23,"Cheese Balls","Lobster Roll","Beef Stew","French Fry Basket","Jello Pudding Pops",6.9
+24,"Cheese Balls","Lobster Roll","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",7.84
+25,"Cheese Balls","Sloppy Joe","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",5.57
+26,"Cheese Balls","Sloppy Joe","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",5.51
+27,"Cheese Balls","Sloppy Joe","Macaroni Salad","Mashed Potato","Jello Pudding Pops",5.29
+28,"Cheese Balls","Sloppy Joe","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",8.18
+29,"Cheese Balls","Sloppy Joe","Macaroni Salad","French Fry Basket","Jello Pudding Pops",5.27
+30,"Cheese Balls","Sloppy Joe","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",8.69
+31,"Cheese Balls","Sloppy Joe","Potato Salad","Mac and Cheese","Jello Pudding Pops",5.57
+32,"Cheese Balls","Sloppy Joe","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",5.91
+33,"Cheese Balls","Sloppy Joe","Potato Salad","Mashed Potato","Jello Pudding Pops",5.3
+34,"Cheese Balls","Sloppy Joe","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",7.76
+35,"Cheese Balls","Sloppy Joe","Potato Salad","French Fry Basket","Jello Pudding Pops",7.3
+36,"Cheese Balls","Sloppy Joe","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",6.93
+37,"Cheese Balls","Sloppy Joe","Spicy Chili","Mac and Cheese","Jello Pudding Pops",5.25
+38,"Cheese Balls","Sloppy Joe","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",7.46
+39,"Cheese Balls","Sloppy Joe","Spicy Chili","Mashed Potato","Jello Pudding Pops",6.5
+40,"Cheese Balls","Sloppy Joe","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",6.41
+41,"Cheese Balls","Sloppy Joe","Spicy Chili","French Fry Basket","Jello Pudding Pops",6.63
+42,"Cheese Balls","Sloppy Joe","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",4.39
+43,"Cheese Balls","Sloppy Joe","Beef Stew","Mac and Cheese","Jello Pudding Pops",4.02
+44,"Cheese Balls","Sloppy Joe","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",3.97
+45,"Cheese Balls","Sloppy Joe","Beef Stew","Mashed Potato","Jello Pudding Pops",7.11
+46,"Cheese Balls","Sloppy Joe","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",7.02
+47,"Cheese Balls","Sloppy Joe","Beef Stew","French Fry Basket","Jello Pudding Pops",6.38
+48,"Cheese Balls","Sloppy Joe","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",6.6
+49,"Cheese Balls","Blackened Fish","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",8.17
+50,"Cheese Balls","Blackened Fish","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",6.44
+51,"Cheese Balls","Blackened Fish","Macaroni Salad","Mashed Potato","Jello Pudding Pops",7.09
+52,"Cheese Balls","Blackened Fish","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",6.48
+53,"Cheese Balls","Blackened Fish","Macaroni Salad","French Fry Basket","Jello Pudding Pops",7.17
+54,"Cheese Balls","Blackened Fish","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",4.75
+55,"Cheese Balls","Blackened Fish","Potato Salad","Mac and Cheese","Jello Pudding Pops",6.13
+56,"Cheese Balls","Blackened Fish","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",6.78
+57,"Cheese Balls","Blackened Fish","Potato Salad","Mashed Potato","Jello Pudding Pops",3.04
+58,"Cheese Balls","Blackened Fish","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",7.13
+59,"Cheese Balls","Blackened Fish","Potato Salad","French Fry Basket","Jello Pudding Pops",7.28
+60,"Cheese Balls","Blackened Fish","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",6.93
+61,"Cheese Balls","Blackened Fish","Spicy Chili","Mac and Cheese","Jello Pudding Pops",6.15
+62,"Cheese Balls","Blackened Fish","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",5.72
+63,"Cheese Balls","Blackened Fish","Spicy Chili","Mashed Potato","Jello Pudding Pops",6.09
+64,"Cheese Balls","Blackened Fish","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",7.82
+65,"Cheese Balls","Blackened Fish","Spicy Chili","French Fry Basket","Jello Pudding Pops",9
+66,"Cheese Balls","Blackened Fish","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",8.95
+67,"Cheese Balls","Blackened Fish","Beef Stew","Mac and Cheese","Jello Pudding Pops",2.04
+68,"Cheese Balls","Blackened Fish","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",5.35
+69,"Cheese Balls","Blackened Fish","Beef Stew","Mashed Potato","Jello Pudding Pops",4.04
+70,"Cheese Balls","Blackened Fish","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",7.15
+71,"Cheese Balls","Blackened Fish","Beef Stew","French Fry Basket","Jello Pudding Pops",6.46
+72,"Cheese Balls","Blackened Fish","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",3.41
+73,"Cheese Balls","Beef Stroganoff","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",5.53
+74,"Cheese Balls","Beef Stroganoff","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",1.53
+75,"Cheese Balls","Beef Stroganoff","Macaroni Salad","Mashed Potato","Jello Pudding Pops",3.08
+76,"Cheese Balls","Beef Stroganoff","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",6.95
+77,"Cheese Balls","Beef Stroganoff","Macaroni Salad","French Fry Basket","Jello Pudding Pops",7.06
+78,"Cheese Balls","Beef Stroganoff","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",4.69
+79,"Cheese Balls","Beef Stroganoff","Potato Salad","Mac and Cheese","Jello Pudding Pops",7.12
+80,"Cheese Balls","Beef Stroganoff","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",7.14
+81,"Cheese Balls","Beef Stroganoff","Potato Salad","Mashed Potato","Jello Pudding Pops",7.24
+82,"Cheese Balls","Beef Stroganoff","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",6.8
+83,"Cheese Balls","Beef Stroganoff","Potato Salad","French Fry Basket","Jello Pudding Pops",7.91
+84,"Cheese Balls","Beef Stroganoff","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",6.61
+85,"Cheese Balls","Beef Stroganoff","Spicy Chili","Mac and Cheese","Jello Pudding Pops",8.51
+86,"Cheese Balls","Beef Stroganoff","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",7.35
+87,"Cheese Balls","Beef Stroganoff","Spicy Chili","Mashed Potato","Jello Pudding Pops",4.79
+88,"Cheese Balls","Beef Stroganoff","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",8.07
+89,"Cheese Balls","Beef Stroganoff","Spicy Chili","French Fry Basket","Jello Pudding Pops",7.04
+90,"Cheese Balls","Beef Stroganoff","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",6.18
+91,"Cheese Balls","Beef Stroganoff","Beef Stew","Mac and Cheese","Jello Pudding Pops",4.62
+92,"Cheese Balls","Beef Stroganoff","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",2.17
+93,"Cheese Balls","Beef Stroganoff","Beef Stew","Mashed Potato","Jello Pudding Pops",1.29
+94,"Cheese Balls","Beef Stroganoff","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",5.62
+95,"Cheese Balls","Beef Stroganoff","Beef Stew","French Fry Basket","Jello Pudding Pops",7.09
+96,"Cheese Balls","Beef Stroganoff","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",6.87
+97,"Deviled Eggs","Lobster Roll","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",5.11
+98,"Deviled Eggs","Lobster Roll","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",9.34
+99,"Deviled Eggs","Lobster Roll","Macaroni Salad","Mashed Potato","Jello Pudding Pops",4.46
+100,"Deviled Eggs","Lobster Roll","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",8.22
+101,"Deviled Eggs","Lobster Roll","Macaroni Salad","French Fry Basket","Jello Pudding Pops",6.45
+102,"Deviled Eggs","Lobster Roll","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",5.78
+103,"Deviled Eggs","Lobster Roll","Potato Salad","Mac and Cheese","Jello Pudding Pops",7.39
+104,"Deviled Eggs","Lobster Roll","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",8.05
+105,"Deviled Eggs","Lobster Roll","Potato Salad","Mashed Potato","Jello Pudding Pops",4.74
+106,"Deviled Eggs","Lobster Roll","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",6.72
+107,"Deviled Eggs","Lobster Roll","Potato Salad","French Fry Basket","Jello Pudding Pops",5.76
+108,"Deviled Eggs","Lobster Roll","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",8.47
+109,"Deviled Eggs","Lobster Roll","Spicy Chili","Mac and Cheese","Jello Pudding Pops",5.84
+110,"Deviled Eggs","Lobster Roll","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",6.13
+111,"Deviled Eggs","Lobster Roll","Spicy Chili","Mashed Potato","Jello Pudding Pops",8.53
+112,"Deviled Eggs","Lobster Roll","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",7.16
+113,"Deviled Eggs","Lobster Roll","Spicy Chili","French Fry Basket","Jello Pudding Pops",8.75
+114,"Deviled Eggs","Lobster Roll","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",8.6
+115,"Deviled Eggs","Lobster Roll","Beef Stew","Mac and Cheese","Jello Pudding Pops",2.83
+116,"Deviled Eggs","Lobster Roll","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",5.77
+117,"Deviled Eggs","Lobster Roll","Beef Stew","Mashed Potato","Jello Pudding Pops",4.78
+118,"Deviled Eggs","Lobster Roll","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",8.06
+119,"Deviled Eggs","Lobster Roll","Beef Stew","French Fry Basket","Jello Pudding Pops",7.49
+120,"Deviled Eggs","Lobster Roll","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",8.33
+121,"Deviled Eggs","Sloppy Joe","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",7.99
+122,"Deviled Eggs","Sloppy Joe","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",4.47
+123,"Deviled Eggs","Sloppy Joe","Macaroni Salad","Mashed Potato","Jello Pudding Pops",7.89
+124,"Deviled Eggs","Sloppy Joe","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",9.36
+125,"Deviled Eggs","Sloppy Joe","Macaroni Salad","French Fry Basket","Jello Pudding Pops",8.34
+126,"Deviled Eggs","Sloppy Joe","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",5.26
+127,"Deviled Eggs","Sloppy Joe","Potato Salad","Mac and Cheese","Jello Pudding Pops",4.12
+128,"Deviled Eggs","Sloppy Joe","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",7.05
+129,"Deviled Eggs","Sloppy Joe","Potato Salad","Mashed Potato","Jello Pudding Pops",8.13
+130,"Deviled Eggs","Sloppy Joe","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",9.01
+131,"Deviled Eggs","Sloppy Joe","Potato Salad","French Fry Basket","Jello Pudding Pops",9.74
+132,"Deviled Eggs","Sloppy Joe","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",6.02
+133,"Deviled Eggs","Sloppy Joe","Spicy Chili","Mac and Cheese","Jello Pudding Pops",8.85
+134,"Deviled Eggs","Sloppy Joe","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",7.25
+135,"Deviled Eggs","Sloppy Joe","Spicy Chili","Mashed Potato","Jello Pudding Pops",5.54
+136,"Deviled Eggs","Sloppy Joe","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",7.04
+137,"Deviled Eggs","Sloppy Joe","Spicy Chili","French Fry Basket","Jello Pudding Pops",7.73
+138,"Deviled Eggs","Sloppy Joe","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",8.08
+139,"Deviled Eggs","Sloppy Joe","Beef Stew","Mac and Cheese","Jello Pudding Pops",3.27
+140,"Deviled Eggs","Sloppy Joe","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",5.2
+141,"Deviled Eggs","Sloppy Joe","Beef Stew","Mashed Potato","Jello Pudding Pops",6.47
+142,"Deviled Eggs","Sloppy Joe","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",4.32
+143,"Deviled Eggs","Sloppy Joe","Beef Stew","French Fry Basket","Jello Pudding Pops",5.65
+144,"Deviled Eggs","Sloppy Joe","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",5.11
+145,"Deviled Eggs","Blackened Fish","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",5.81
+146,"Deviled Eggs","Blackened Fish","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",8.43
+147,"Deviled Eggs","Blackened Fish","Macaroni Salad","Mashed Potato","Jello Pudding Pops",3.85
+148,"Deviled Eggs","Blackened Fish","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",7.15
+149,"Deviled Eggs","Blackened Fish","Macaroni Salad","French Fry Basket","Jello Pudding Pops",8.53
+150,"Deviled Eggs","Blackened Fish","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",5.52
+151,"Deviled Eggs","Blackened Fish","Potato Salad","Mac and Cheese","Jello Pudding Pops",4.92
+152,"Deviled Eggs","Blackened Fish","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",3.69
+153,"Deviled Eggs","Blackened Fish","Potato Salad","Mashed Potato","Jello Pudding Pops",6.64
+154,"Deviled Eggs","Blackened Fish","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",3.76
+155,"Deviled Eggs","Blackened Fish","Potato Salad","French Fry Basket","Jello Pudding Pops",7.03
+156,"Deviled Eggs","Blackened Fish","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",6.16
+157,"Deviled Eggs","Blackened Fish","Spicy Chili","Mac and Cheese","Jello Pudding Pops",5.41
+158,"Deviled Eggs","Blackened Fish","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",5.9
+159,"Deviled Eggs","Blackened Fish","Spicy Chili","Mashed Potato","Jello Pudding Pops",5.66
+160,"Deviled Eggs","Blackened Fish","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",6.01
+161,"Deviled Eggs","Blackened Fish","Spicy Chili","French Fry Basket","Jello Pudding Pops",6.13
+162,"Deviled Eggs","Blackened Fish","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",4.88
+163,"Deviled Eggs","Blackened Fish","Beef Stew","Mac and Cheese","Jello Pudding Pops",4.79
+164,"Deviled Eggs","Blackened Fish","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",8.44
+165,"Deviled Eggs","Blackened Fish","Beef Stew","Mashed Potato","Jello Pudding Pops",3.78
+166,"Deviled Eggs","Blackened Fish","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",7.73
+167,"Deviled Eggs","Blackened Fish","Beef Stew","French Fry Basket","Jello Pudding Pops",5.9
+168,"Deviled Eggs","Blackened Fish","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",3.14
+169,"Deviled Eggs","Beef Stroganoff","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",6.24
+170,"Deviled Eggs","Beef Stroganoff","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",5.29
+171,"Deviled Eggs","Beef Stroganoff","Macaroni Salad","Mashed Potato","Jello Pudding Pops",4.29
+172,"Deviled Eggs","Beef Stroganoff","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",3.4
+173,"Deviled Eggs","Beef Stroganoff","Macaroni Salad","French Fry Basket","Jello Pudding Pops",5.23
+174,"Deviled Eggs","Beef Stroganoff","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",4.62
+175,"Deviled Eggs","Beef Stroganoff","Potato Salad","Mac and Cheese","Jello Pudding Pops",9.51
+176,"Deviled Eggs","Beef Stroganoff","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",6.59
+177,"Deviled Eggs","Beef Stroganoff","Potato Salad","Mashed Potato","Jello Pudding Pops",5.11
+178,"Deviled Eggs","Beef Stroganoff","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",7.71
+179,"Deviled Eggs","Beef Stroganoff","Potato Salad","French Fry Basket","Jello Pudding Pops",1.38
+180,"Deviled Eggs","Beef Stroganoff","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",7.69
+181,"Deviled Eggs","Beef Stroganoff","Spicy Chili","Mac and Cheese","Jello Pudding Pops",3.63
+182,"Deviled Eggs","Beef Stroganoff","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",6.3
+183,"Deviled Eggs","Beef Stroganoff","Spicy Chili","Mashed Potato","Jello Pudding Pops",7.5
+184,"Deviled Eggs","Beef Stroganoff","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",6.24
+185,"Deviled Eggs","Beef Stroganoff","Spicy Chili","French Fry Basket","Jello Pudding Pops",7.24
+186,"Deviled Eggs","Beef Stroganoff","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",6.98
+187,"Deviled Eggs","Beef Stroganoff","Beef Stew","Mac and Cheese","Jello Pudding Pops",3.77
+188,"Deviled Eggs","Beef Stroganoff","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",2.62
+189,"Deviled Eggs","Beef Stroganoff","Beef Stew","Mashed Potato","Jello Pudding Pops",4.28
+190,"Deviled Eggs","Beef Stroganoff","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",6.72
+191,"Deviled Eggs","Beef Stroganoff","Beef Stew","French Fry Basket","Jello Pudding Pops",4.22
+192,"Deviled Eggs","Beef Stroganoff","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",6.76
+193,"Tater Tots","Lobster Roll","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",5.74
+194,"Tater Tots","Lobster Roll","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",8.76
+195,"Tater Tots","Lobster Roll","Macaroni Salad","Mashed Potato","Jello Pudding Pops",8.46
+196,"Tater Tots","Lobster Roll","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",8.12
+197,"Tater Tots","Lobster Roll","Macaroni Salad","French Fry Basket","Jello Pudding Pops",8.08
+198,"Tater Tots","Lobster Roll","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",7.75
+199,"Tater Tots","Lobster Roll","Potato Salad","Mac and Cheese","Jello Pudding Pops",9.4
+200,"Tater Tots","Lobster Roll","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",7.55
+201,"Tater Tots","Lobster Roll","Potato Salad","Mashed Potato","Jello Pudding Pops",7.74
+202,"Tater Tots","Lobster Roll","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",7.82
+203,"Tater Tots","Lobster Roll","Potato Salad","French Fry Basket","Jello Pudding Pops",7.03
+204,"Tater Tots","Lobster Roll","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",8.17
+205,"Tater Tots","Lobster Roll","Spicy Chili","Mac and Cheese","Jello Pudding Pops",5.79
+206,"Tater Tots","Lobster Roll","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",8.48
+207,"Tater Tots","Lobster Roll","Spicy Chili","Mashed Potato","Jello Pudding Pops",4.57
+208,"Tater Tots","Lobster Roll","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",4.41
+209,"Tater Tots","Lobster Roll","Spicy Chili","French Fry Basket","Jello Pudding Pops",8.36
+210,"Tater Tots","Lobster Roll","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",9.27
+211,"Tater Tots","Lobster Roll","Beef Stew","Mac and Cheese","Jello Pudding Pops",8.68
+212,"Tater Tots","Lobster Roll","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",7.66
+213,"Tater Tots","Lobster Roll","Beef Stew","Mashed Potato","Jello Pudding Pops",4.21
+214,"Tater Tots","Lobster Roll","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",7.01
+215,"Tater Tots","Lobster Roll","Beef Stew","French Fry Basket","Jello Pudding Pops",6.88
+216,"Tater Tots","Lobster Roll","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",8.28
+217,"Tater Tots","Sloppy Joe","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",7.59
+218,"Tater Tots","Sloppy Joe","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",6.95
+219,"Tater Tots","Sloppy Joe","Macaroni Salad","Mashed Potato","Jello Pudding Pops",5.86
+220,"Tater Tots","Sloppy Joe","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",6.65
+221,"Tater Tots","Sloppy Joe","Macaroni Salad","French Fry Basket","Jello Pudding Pops",5.71
+222,"Tater Tots","Sloppy Joe","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",9.53
+223,"Tater Tots","Sloppy Joe","Potato Salad","Mac and Cheese","Jello Pudding Pops",6.78
+224,"Tater Tots","Sloppy Joe","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",8.18
+225,"Tater Tots","Sloppy Joe","Potato Salad","Mashed Potato","Jello Pudding Pops",5.79
+226,"Tater Tots","Sloppy Joe","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",8.57
+227,"Tater Tots","Sloppy Joe","Potato Salad","French Fry Basket","Jello Pudding Pops",6.1
+228,"Tater Tots","Sloppy Joe","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",7.45
+229,"Tater Tots","Sloppy Joe","Spicy Chili","Mac and Cheese","Jello Pudding Pops",7.05
+230,"Tater Tots","Sloppy Joe","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",7.89
+231,"Tater Tots","Sloppy Joe","Spicy Chili","Mashed Potato","Jello Pudding Pops",6.11
+232,"Tater Tots","Sloppy Joe","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",8.66
+233,"Tater Tots","Sloppy Joe","Spicy Chili","French Fry Basket","Jello Pudding Pops",7.73
+234,"Tater Tots","Sloppy Joe","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",9.22
+235,"Tater Tots","Sloppy Joe","Beef Stew","Mac and Cheese","Jello Pudding Pops",6.05
+236,"Tater Tots","Sloppy Joe","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",6.98
+237,"Tater Tots","Sloppy Joe","Beef Stew","Mashed Potato","Jello Pudding Pops",7.24
+238,"Tater Tots","Sloppy Joe","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",5.1
+239,"Tater Tots","Sloppy Joe","Beef Stew","French Fry Basket","Jello Pudding Pops",6.78
+240,"Tater Tots","Sloppy Joe","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",8.09
+241,"Tater Tots","Blackened Fish","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",9.22
+242,"Tater Tots","Blackened Fish","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",5.77
+243,"Tater Tots","Blackened Fish","Macaroni Salad","Mashed Potato","Jello Pudding Pops",4.97
+244,"Tater Tots","Blackened Fish","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",9.33
+245,"Tater Tots","Blackened Fish","Macaroni Salad","French Fry Basket","Jello Pudding Pops",6.01
+246,"Tater Tots","Blackened Fish","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",7.33
+247,"Tater Tots","Blackened Fish","Potato Salad","Mac and Cheese","Jello Pudding Pops",7.7
+248,"Tater Tots","Blackened Fish","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",8.33
+249,"Tater Tots","Blackened Fish","Potato Salad","Mashed Potato","Jello Pudding Pops",6.26
+250,"Tater Tots","Blackened Fish","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",8.53
+251,"Tater Tots","Blackened Fish","Potato Salad","French Fry Basket","Jello Pudding Pops",6.57
+252,"Tater Tots","Blackened Fish","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",6.58
+253,"Tater Tots","Blackened Fish","Spicy Chili","Mac and Cheese","Jello Pudding Pops",9.3
+254,"Tater Tots","Blackened Fish","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",8.99
+255,"Tater Tots","Blackened Fish","Spicy Chili","Mashed Potato","Jello Pudding Pops",8.28
+256,"Tater Tots","Blackened Fish","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",8.31
+257,"Tater Tots","Blackened Fish","Spicy Chili","French Fry Basket","Jello Pudding Pops",7.29
+258,"Tater Tots","Blackened Fish","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",6.6
+259,"Tater Tots","Blackened Fish","Beef Stew","Mac and Cheese","Jello Pudding Pops",6.09
+260,"Tater Tots","Blackened Fish","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",5.28
+261,"Tater Tots","Blackened Fish","Beef Stew","Mashed Potato","Jello Pudding Pops",7.51
+262,"Tater Tots","Blackened Fish","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",8.34
+263,"Tater Tots","Blackened Fish","Beef Stew","French Fry Basket","Jello Pudding Pops",6.01
+264,"Tater Tots","Blackened Fish","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",5.46
+265,"Tater Tots","Beef Stroganoff","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",9.06
+266,"Tater Tots","Beef Stroganoff","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",6.78
+267,"Tater Tots","Beef Stroganoff","Macaroni Salad","Mashed Potato","Jello Pudding Pops",5.14
+268,"Tater Tots","Beef Stroganoff","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",9.36
+269,"Tater Tots","Beef Stroganoff","Macaroni Salad","French Fry Basket","Jello Pudding Pops",5.32
+270,"Tater Tots","Beef Stroganoff","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",8.93
+271,"Tater Tots","Beef Stroganoff","Potato Salad","Mac and Cheese","Jello Pudding Pops",8.26
+272,"Tater Tots","Beef Stroganoff","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",9.15
+273,"Tater Tots","Beef Stroganoff","Potato Salad","Mashed Potato","Jello Pudding Pops",6.55
+274,"Tater Tots","Beef Stroganoff","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",6.66
+275,"Tater Tots","Beef Stroganoff","Potato Salad","French Fry Basket","Jello Pudding Pops",3.92
+276,"Tater Tots","Beef Stroganoff","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",4.99
+277,"Tater Tots","Beef Stroganoff","Spicy Chili","Mac and Cheese","Jello Pudding Pops",8.06
+278,"Tater Tots","Beef Stroganoff","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",6.22
+279,"Tater Tots","Beef Stroganoff","Spicy Chili","Mashed Potato","Jello Pudding Pops",5.87
+280,"Tater Tots","Beef Stroganoff","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",6.78
+281,"Tater Tots","Beef Stroganoff","Spicy Chili","French Fry Basket","Jello Pudding Pops",7.22
+282,"Tater Tots","Beef Stroganoff","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",8.7
+283,"Tater Tots","Beef Stroganoff","Beef Stew","Mac and Cheese","Jello Pudding Pops",3.52
+284,"Tater Tots","Beef Stroganoff","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",9.74
+285,"Tater Tots","Beef Stroganoff","Beef Stew","Mashed Potato","Jello Pudding Pops",6.12
+286,"Tater Tots","Beef Stroganoff","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",5.61
+287,"Tater Tots","Beef Stroganoff","Beef Stew","French Fry Basket","Jello Pudding Pops",6.43
+288,"Tater Tots","Beef Stroganoff","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",9.6
+289,"Stuffed Mushrooms","Lobster Roll","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",3.31
+290,"Stuffed Mushrooms","Lobster Roll","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",6.59
+291,"Stuffed Mushrooms","Lobster Roll","Macaroni Salad","Mashed Potato","Jello Pudding Pops",9.03
+292,"Stuffed Mushrooms","Lobster Roll","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",4.79
+293,"Stuffed Mushrooms","Lobster Roll","Macaroni Salad","French Fry Basket","Jello Pudding Pops",5.47
+294,"Stuffed Mushrooms","Lobster Roll","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",6.81
+295,"Stuffed Mushrooms","Lobster Roll","Potato Salad","Mac and Cheese","Jello Pudding Pops",7.03
+296,"Stuffed Mushrooms","Lobster Roll","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",6.94
+297,"Stuffed Mushrooms","Lobster Roll","Potato Salad","Mashed Potato","Jello Pudding Pops",6.5
+298,"Stuffed Mushrooms","Lobster Roll","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",4.09
+299,"Stuffed Mushrooms","Lobster Roll","Potato Salad","French Fry Basket","Jello Pudding Pops",2.94
+300,"Stuffed Mushrooms","Lobster Roll","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",5.59
+301,"Stuffed Mushrooms","Lobster Roll","Spicy Chili","Mac and Cheese","Jello Pudding Pops",3.42
+302,"Stuffed Mushrooms","Lobster Roll","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",4.47
+303,"Stuffed Mushrooms","Lobster Roll","Spicy Chili","Mashed Potato","Jello Pudding Pops",4.74
+304,"Stuffed Mushrooms","Lobster Roll","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",6.42
+305,"Stuffed Mushrooms","Lobster Roll","Spicy Chili","French Fry Basket","Jello Pudding Pops",5.42
+306,"Stuffed Mushrooms","Lobster Roll","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",8.87
+307,"Stuffed Mushrooms","Lobster Roll","Beef Stew","Mac and Cheese","Jello Pudding Pops",5.83
+308,"Stuffed Mushrooms","Lobster Roll","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",5.61
+309,"Stuffed Mushrooms","Lobster Roll","Beef Stew","Mashed Potato","Jello Pudding Pops",5.26
+310,"Stuffed Mushrooms","Lobster Roll","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",6.93
+311,"Stuffed Mushrooms","Lobster Roll","Beef Stew","French Fry Basket","Jello Pudding Pops",4.92
+312,"Stuffed Mushrooms","Lobster Roll","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",2.98
+313,"Stuffed Mushrooms","Sloppy Joe","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",2.2
+314,"Stuffed Mushrooms","Sloppy Joe","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",6.24
+315,"Stuffed Mushrooms","Sloppy Joe","Macaroni Salad","Mashed Potato","Jello Pudding Pops",6.67
+316,"Stuffed Mushrooms","Sloppy Joe","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",7.83
+317,"Stuffed Mushrooms","Sloppy Joe","Macaroni Salad","French Fry Basket","Jello Pudding Pops",5.37
+318,"Stuffed Mushrooms","Sloppy Joe","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",8
+319,"Stuffed Mushrooms","Sloppy Joe","Potato Salad","Mac and Cheese","Jello Pudding Pops",5.13
+320,"Stuffed Mushrooms","Sloppy Joe","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",5.21
+321,"Stuffed Mushrooms","Sloppy Joe","Potato Salad","Mashed Potato","Jello Pudding Pops",5.74
+322,"Stuffed Mushrooms","Sloppy Joe","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",6.48
+323,"Stuffed Mushrooms","Sloppy Joe","Potato Salad","French Fry Basket","Jello Pudding Pops",5.5
+324,"Stuffed Mushrooms","Sloppy Joe","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",8.4
+325,"Stuffed Mushrooms","Sloppy Joe","Spicy Chili","Mac and Cheese","Jello Pudding Pops",4.5
+326,"Stuffed Mushrooms","Sloppy Joe","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",6.58
+327,"Stuffed Mushrooms","Sloppy Joe","Spicy Chili","Mashed Potato","Jello Pudding Pops",5.63
+328,"Stuffed Mushrooms","Sloppy Joe","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",1.83
+329,"Stuffed Mushrooms","Sloppy Joe","Spicy Chili","French Fry Basket","Jello Pudding Pops",7.44
+330,"Stuffed Mushrooms","Sloppy Joe","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",7.6
+331,"Stuffed Mushrooms","Sloppy Joe","Beef Stew","Mac and Cheese","Jello Pudding Pops",6.33
+332,"Stuffed Mushrooms","Sloppy Joe","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",2.79
+333,"Stuffed Mushrooms","Sloppy Joe","Beef Stew","Mashed Potato","Jello Pudding Pops",3.28
+334,"Stuffed Mushrooms","Sloppy Joe","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",5.8
+335,"Stuffed Mushrooms","Sloppy Joe","Beef Stew","French Fry Basket","Jello Pudding Pops",5.67
+336,"Stuffed Mushrooms","Sloppy Joe","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",3.24
+337,"Stuffed Mushrooms","Blackened Fish","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",6.42
+338,"Stuffed Mushrooms","Blackened Fish","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",6.62
+339,"Stuffed Mushrooms","Blackened Fish","Macaroni Salad","Mashed Potato","Jello Pudding Pops",4.43
+340,"Stuffed Mushrooms","Blackened Fish","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",5.35
+341,"Stuffed Mushrooms","Blackened Fish","Macaroni Salad","French Fry Basket","Jello Pudding Pops",3.39
+342,"Stuffed Mushrooms","Blackened Fish","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",5.86
+343,"Stuffed Mushrooms","Blackened Fish","Potato Salad","Mac and Cheese","Jello Pudding Pops",3.09
+344,"Stuffed Mushrooms","Blackened Fish","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",7.09
+345,"Stuffed Mushrooms","Blackened Fish","Potato Salad","Mashed Potato","Jello Pudding Pops",7.04
+346,"Stuffed Mushrooms","Blackened Fish","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",4.01
+347,"Stuffed Mushrooms","Blackened Fish","Potato Salad","French Fry Basket","Jello Pudding Pops",4.43
+348,"Stuffed Mushrooms","Blackened Fish","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",4.03
+349,"Stuffed Mushrooms","Blackened Fish","Spicy Chili","Mac and Cheese","Jello Pudding Pops",6.28
+350,"Stuffed Mushrooms","Blackened Fish","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",7.37
+351,"Stuffed Mushrooms","Blackened Fish","Spicy Chili","Mashed Potato","Jello Pudding Pops",5.05
+352,"Stuffed Mushrooms","Blackened Fish","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",6.72
+353,"Stuffed Mushrooms","Blackened Fish","Spicy Chili","French Fry Basket","Jello Pudding Pops",5.37
+354,"Stuffed Mushrooms","Blackened Fish","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",7.95
+355,"Stuffed Mushrooms","Blackened Fish","Beef Stew","Mac and Cheese","Jello Pudding Pops",7.03
+356,"Stuffed Mushrooms","Blackened Fish","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",7.82
+357,"Stuffed Mushrooms","Blackened Fish","Beef Stew","Mashed Potato","Jello Pudding Pops",2.86
+358,"Stuffed Mushrooms","Blackened Fish","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",4.91
+359,"Stuffed Mushrooms","Blackened Fish","Beef Stew","French Fry Basket","Jello Pudding Pops",5.25
+360,"Stuffed Mushrooms","Blackened Fish","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",3.19
+361,"Stuffed Mushrooms","Beef Stroganoff","Macaroni Salad","Mac and Cheese","Jello Pudding Pops",3.78
+362,"Stuffed Mushrooms","Beef Stroganoff","Macaroni Salad","Mac and Cheese","Molten Chocolate Lava Cake",3.95
+363,"Stuffed Mushrooms","Beef Stroganoff","Macaroni Salad","Mashed Potato","Jello Pudding Pops",3.46
+364,"Stuffed Mushrooms","Beef Stroganoff","Macaroni Salad","Mashed Potato","Molten Chocolate Lava Cake",5.64
+365,"Stuffed Mushrooms","Beef Stroganoff","Macaroni Salad","French Fry Basket","Jello Pudding Pops",3.35
+366,"Stuffed Mushrooms","Beef Stroganoff","Macaroni Salad","French Fry Basket","Molten Chocolate Lava Cake",7.33
+367,"Stuffed Mushrooms","Beef Stroganoff","Potato Salad","Mac and Cheese","Jello Pudding Pops",3.07
+368,"Stuffed Mushrooms","Beef Stroganoff","Potato Salad","Mac and Cheese","Molten Chocolate Lava Cake",6.92
+369,"Stuffed Mushrooms","Beef Stroganoff","Potato Salad","Mashed Potato","Jello Pudding Pops",4.38
+370,"Stuffed Mushrooms","Beef Stroganoff","Potato Salad","Mashed Potato","Molten Chocolate Lava Cake",5.94
+371,"Stuffed Mushrooms","Beef Stroganoff","Potato Salad","French Fry Basket","Jello Pudding Pops",5.18
+372,"Stuffed Mushrooms","Beef Stroganoff","Potato Salad","French Fry Basket","Molten Chocolate Lava Cake",5.87
+373,"Stuffed Mushrooms","Beef Stroganoff","Spicy Chili","Mac and Cheese","Jello Pudding Pops",5.83
+374,"Stuffed Mushrooms","Beef Stroganoff","Spicy Chili","Mac and Cheese","Molten Chocolate Lava Cake",6.16
+375,"Stuffed Mushrooms","Beef Stroganoff","Spicy Chili","Mashed Potato","Jello Pudding Pops",4.65
+376,"Stuffed Mushrooms","Beef Stroganoff","Spicy Chili","Mashed Potato","Molten Chocolate Lava Cake",6.18
+377,"Stuffed Mushrooms","Beef Stroganoff","Spicy Chili","French Fry Basket","Jello Pudding Pops",6.33
+378,"Stuffed Mushrooms","Beef Stroganoff","Spicy Chili","French Fry Basket","Molten Chocolate Lava Cake",6.77
+379,"Stuffed Mushrooms","Beef Stroganoff","Beef Stew","Mac and Cheese","Jello Pudding Pops",3.9
+380,"Stuffed Mushrooms","Beef Stroganoff","Beef Stew","Mac and Cheese","Molten Chocolate Lava Cake",8.12
+381,"Stuffed Mushrooms","Beef Stroganoff","Beef Stew","Mashed Potato","Jello Pudding Pops",5.92
+382,"Stuffed Mushrooms","Beef Stroganoff","Beef Stew","Mashed Potato","Molten Chocolate Lava Cake",6.01
+383,"Stuffed Mushrooms","Beef Stroganoff","Beef Stew","French Fry Basket","Jello Pudding Pops",6.17
+384,"Stuffed Mushrooms","Beef Stroganoff","Beef Stew","French Fry Basket","Molten Chocolate Lava Cake",5.12
